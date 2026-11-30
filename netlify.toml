@@ -1,0 +1,12 @@
+# Netlify build settings for the Next.js web app at the repo root.
+# The mobile/ Expo client is not part of this deploy; Next.js runtime and
+# App Router API routes are handled by the @netlify/plugin-nextjs runtime,
+# which Netlify installs automatically when it detects Next.js.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  # Next.js 16 requires Node >= 20.9.
+  NODE_VERSION = "22"
