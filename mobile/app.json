@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "ProofPulse",
+    "slug": "proofpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ProofPulse reads the screenshot you choose so it can find the claim in the image.",
+          "cameraPermission": "ProofPulse uses the camera so you can photograph the claim you want checked.",
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
