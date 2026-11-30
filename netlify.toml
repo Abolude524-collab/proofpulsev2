@@ -6,6 +6,10 @@
 [build]
   command = "npm run build"
   publish = ".next"
+  # GEMMA_MODEL holds a public model identifier, not a credential: the same
+  # string is the compiled-in fallback in lib/constants.ts, so it always
+  # appears in the server bundle. Omit it from the secrets scan.
+  SECRETS_SCAN_OMIT_KEYS = "GEMMA_MODEL"
 
 [build.environment]
   # Next.js 16 requires Node >= 20.9.
